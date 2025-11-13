@@ -1,0 +1,96 @@
+body{
+    background-color: #FF6B01;
+    color: #FFFFFF;
+}
+
+.conteiners{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    padding: 10px;
+    background-color: #353535;
+    border-radius: 15px;
+    box-shadow: 0 0 10PX greenyellow;
+}
+.textototos{
+    display: inline-flexbox ;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+}
+.imagem{
+    width: 100px;
+    height: auto;
+}
+
+.encabezado{
+    text-align: center;
+    padding: 10px;
+    background-color: #353535;
+    border-radius: 15px;
+    box-shadow: 0 0 10PX greenyellow;
+    
+}
+
+.iman{
+    border: 5px solid #353535;
+    border-radius: 5px;
+    box-shadow: 0 0 10PX greenyellow;
+}
+
+.contenedor{
+    
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    border-radius: 5px;
+     
+}
+
+.caja{
+    font-size: 13px;
+    width: 200px;
+    height: 50px;
+    border-radius: 15px;
+    text-align: center;
+    margin-right: auto;
+    background-color: #353535;
+    border:3px solid greenyellow;
+    
+}
+
+
+
+.parrafo{
+    text-align: justify;
+    padding: 10px;
+    background-color: #353535;
+    border-radius: 15px;
+    box-shadow: 0 0 10PX greenyellow;
+    
+}
+h3{
+    text-align: center;
+}
+
+a{
+    color: #FFFFFF;
+}
+
+img{
+    width: 200px;
+    height: 300px;
+    flex-direction: row;
+    border-radius: 20px;
+    box-shadow: 0 0 15px greenyellow;
+        
+}
+
+h3{
+    text-align: left;
+}
+.contacto{
+    color: aqua;
+    text-align: center;
+     }

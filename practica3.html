@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informatica Pract 3</title>
+    <link rel="stylesheet" href="practica.css">
+    <link rel="shortcut icon" href="faviconpag.png.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="superiores.html">
+</head>
+<body>
+    <div class="conteiners">
+        <img src="faviconpag.png.png" 
+        alt="" 
+        class="imagem">
+        <div class="textototos">
+            <h1>Informática en las Telecomunicaciones</h1>
+            <h2 id="inicio">Práctica-3 | HTML | Ciclo 2025-II</h2>
+        </div>
+
+    </div>
+    
+    <br>
+
+    <section class="contenedor">
+        
+        <div class="caja cero"><h2><a href="#osi">Modelo OSI</a></h2></div>
+        <div class="caja uno"><h2><a href="#fisica">Capa Física</a></h2></div>
+        <div class="caja dos"><h2><a href="#enlace">Capa Enlace</a></h2></div>
+        <div class="caja tres"><h2><a href="#red">Capa de Red</a></h2></div>
+        <div class="caja cuatro"><h2><a href="#transporte">Capa de Transporte</a></h2></div>
+        <div class="caja cinco"><h2><a href="superiores.html" target="_blank">Capas Superiores</a></h2></div>
+        
+        
+    </section>
+    <br>
+
+    <div class="iman">
+    <img src="imauno.jpg" alt="" width="600px">
+
+    </div>
+
+   <br>
+    <section class="parrafo uno">
+        <h3 id="osi">Modelo OSI</h3>
+        <p>El modelo OSI (Open Systems Interconnection) es un marco conceptual desarrollado por la Organización Internacional de Normalización (ISO) que sirve para estandarizar y describir cómo los sistemas y redes informáticas se comunican entre sí. Este modelo divide el proceso de comunicación en siete capas o niveles de abstracción, cada uno con funciones específicas que facilitan la interoperabilidad y el intercambio de datos entre diferentes sistemas y tecnologías.
+
+        Las siete capas del modelo OSI, de la más baja a la más alta, son: <br>
+
+        Capa física: se encarga de la transmisión de bits a través de un medio físico.
+        <br>
+        Capa de enlace de datos: asegura una transferencia confiable de datos a nivel de enlace.
+        <br>
+        Capa de red: maneja el direccionamiento y encaminamiento de paquetes.
+        <br>
+        Capa de transporte: garantiza la transferencia de datos completa y sin errores.
+        <br>
+        Capa de sesión: administra las conexiones y sesiones entre aplicaciones.
+        <br>
+        Capa de presentación: se encarga de la representación, codificación y cifrado de datos.
+        <br>
+        Capa de aplicación: proporciona servicios y protocolos para aplicaciones de usuario final.
+        <br>
+        Este modelo no define protocolos específicos, sino que proporciona un esquema para el desarrollo y la interoperabilidad de protocolos y tecnologías que permiten que los datos viajen de un dispositivo a otro de forma ordenada y eficiente, facilitando la comprensión y solución de problemas en redes complejas.</p>
+
+    </section>
+    <br><br>
+    <section class="parrafo dos">
+        <h3 id="fisica">Capa Física</h3>
+        <p>La capa física es la primera y más baja capa del modelo OSI, encargada de la transmisión y recepción de bits a través de un medio físico. Su función principal es transformar los bits en señales eléctricas, ópticas o de radio que puedan ser transmitidas por el medio, y luego recuperar esas señales para convertirlas nuevamente en bits en el dispositivo receptor. Incluye la definición de las características eléctricas, mecánicas, funcionales y procedimentales para activar, mantener y desactivar el enlace físico entre dispositivos.
+
+Además, se encarga de la codificación y modulación de señales, la sincronización de bits, la especificación de conectores, cables, topologías físicas y modos de transmisión como simplex, half duplex y full duplex. Esta capa es crucial para establecer, mantener y terminar la conexión física y asegurar que los datos se transmitan correctamente en forma de bits en redes cableadas o inalámbricas, usando diversas tecnologías como cables de cobre, fibra óptica o radiofrecuencia.</p>
+    </section>
+    <br><br>
+    <section class="parrafo tres">
+    <h3 id="enlace">Capa Enlace</h3>
+    <p>La capa de enlace de datos es la segunda capa del modelo OSI y se encarga de gestionar la transferencia de datos sin errores entre dispositivos que están conectados directamente en una red. Su función principal es organizar los datos en tramas, supervisar su transferencia y garantizar la integridad de estas mediante la detección y corrección de errores. Además, controla el acceso al medio compartido y maneja el control de flujo para evitar desbordar a dispositivos más lentos.
+
+Esta capa se divide en dos subcapas: la subcapa de control de enlace lógico (LLC), que ofrece servicios a la capa de red como el control de flujo y la multiplexación, y la subcapa de acceso al medio (MAC), que controla cómo los dispositivos acceden físicamente al medio de transmisión. La capa de enlace también utiliza direcciones físicas (MAC) para identificar los dispositivos en la red y puede ofrecer diferentes tipos de servicios según la necesidad, como servicios con o sin acuse de recibo y orientados o no a la conexión, adaptándose así a diferentes condiciones de red</p>
+    </section>
+    <br><br>
+    <section class="parrafo cuatro">
+    <h3 id="red">Capa Red</h3>
+    <p>La capa de red es la tercera capa del modelo OSI y su función principal es el direccionamiento y el enrutamiento de los datos para que puedan llegar desde el origen al destino a través de una o varias redes. Esta capa determina la mejor ruta para el envío de paquetes y establece una conexión lógica entre los dispositivos finales, incluso si están en redes diferentes.
+
+    Entre sus responsabilidades están: el control de flujo, la supervisión de conexiones, el análisis y corrección de errores, y la gestión de congestiones para asegurar una transmisión eficiente y sin interrupciones. Utiliza direcciones lógicas como direcciones IP para identificar dispositivos y maneja protocolos como IPv4, IPv6, OSPF e ICMP. Además, encapsula los datos de la capa de transporte en paquetes y los envía hacia la capa de enlace para su transmisión física. La capa de red también desencapsula los paquetes recibidos para pasarlos a las capas superiores si la dirección destino coincide con la del receptor. Esta capa es fundamental para la comunicación interredes y el funcionamiento global de Internet.</p>
+    </section>
+    <br><br>
+    <section class="parrafo cinco">
+    <h3 id="transporte">Capa de Transporte</h3>
+    <p>La capa de transporte, cuarta capa del modelo OSI, es responsable de establecer una comunicación confiable y transparente de extremo a extremo entre dos dispositivos en la red. Esta capa gestiona la segmentación de datos, dividiéndolos en segmentos manejables para su transmisión, y luego se encarga de reensamblar esos segmentos en el destino para reconstruir el mensaje original.
+
+    Entre sus funciones principales se encuentran garantizar la integridad y orden correcto de los datos mediante mecanismos de control de errores y acuse de recibo, así como implementar control de flujo para evitar que un receptor más lento se sature. Además, puede manejar la multiplexación permitiendo que múltiples aplicaciones usen simultáneamente la red mediante la asignación de puertos. Proporciona dos tipos de servicios: orientado a conexión, como TCP, que garantiza la entrega fiable y ordenada, y no orientado a conexión, como UDP, que es más rápido pero menos fiable, útil para transmisiones en tiempo real. También tiene la capacidad de evitar congestiones en la red regulando la velocidad de transmisión cuando es necesario.</p>
+    </section>
+
+    <br><br>
+
+    <a href="#inicio">
+        <i class="fa-solid fa-house"><h2>Ir al inicio</h2></i>
+        
+    </a>   
+    
+</body>
+</html>
